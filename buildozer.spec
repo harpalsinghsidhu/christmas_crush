@@ -1,4 +1,6 @@
 [app]
+p4a.branch = v2024.01.21
+android.ndk = 25b
 title = Christmas Crush
 package.name = christmascrush
 package.domain = org.example
